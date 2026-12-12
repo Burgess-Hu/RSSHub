@@ -194,9 +194,6 @@
   "/dblp/:field": [
     "ytno1"
   ],
-  "/dianping/user/:id": [
-    "pseudoyu"
-  ],
   "/dingshao/share/:shortId": [
     "TonyRL"
   ],
@@ -498,6 +495,12 @@
   "/alistapart/:topic": [
     "Rjnishant530"
   ],
+  "/amis-outlook/market-monitor": [
+    "TonyRL"
+  ],
+  "/amis-outlook/market-news-summary": [
+    "TonyRL"
+  ],
   "/amz123/kx": [
     "defp"
   ],
@@ -562,6 +565,9 @@
   ],
   "/deltaio/blog": [
     "RengarLee"
+  ],
+  "/dianping/user/:id": [
+    "pseudoyu"
   ],
   "/dockerhub/build/:owner/:image/:tag?": [
     "HenryQW"
@@ -1488,6 +1494,16 @@
   ],
   "/newslaundry/subscriber-only": [
     "Rjnishant530"
+  ],
+  "/nhentai/index/:key/:keyword/:mode?": [
+    "MegrezZhu",
+    "hoilc",
+    "pseudoyu"
+  ],
+  "/nhentai/search/:keyword/:mode?": [
+    "MegrezZhu",
+    "hoilc",
+    "pseudoyu"
   ],
   "/odaily/newsflash": [
     "nczitzk"
@@ -4469,6 +4485,9 @@
   ],
   "/fda/cdrh/:titleOnly?": [
     "nczitzk"
+  ],
+  "/feedtrade/weekly": [
+    "TonyRL"
   ],
   "/ff14/zh/:type?": [
     "Kiotlin",
@@ -9722,6 +9741,12 @@
   "/zju/sis/:type": [
     "Alex222222222222"
   ],
+  "/zju/zjumaa/exhibition/:type": [
+    "magazian"
+  ],
+  "/zju/zjumaa/notice": [
+    "magazian"
+  ],
   "/zjut/design/:type": [
     "yikZero"
   ],
@@ -11926,16 +11951,6 @@
   "/nciae/xsxx": [
     "SunShinenny"
   ],
-  "/nhentai/index/:key/:keyword/:mode?": [
-    "MegrezZhu",
-    "hoilc",
-    "pseudoyu"
-  ],
-  "/nhentai/search/:keyword/:mode?": [
-    "MegrezZhu",
-    "hoilc",
-    "pseudoyu"
-  ],
   "/nintendo/eshop/jp": [
     "HFO4"
   ],
@@ -12706,9 +12721,6 @@
   "/zhihu/pin/hotlist": [
     "xyqfer"
   ],
-  "/zhihu/people/pins/:id": [
-    "xyqfer"
-  ],
   "/zhihu/xhu/people/answers/:hexId": [
     "JimenezLi"
   ],
@@ -12750,6 +12762,9 @@
     "nczitzk",
     "pseudoyu",
     "DIYgod"
+  ],
+  "/zhihu/people/pins/:id": [
+    "xyqfer"
   ],
   "/zhihu/posts/:usertype/:id": [
     "whtsky",
