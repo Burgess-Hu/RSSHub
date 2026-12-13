@@ -2427,6 +2427,7 @@ export type RoutePath =
   | `/mymusicsheet/user/sheets/:username/:iso?/:freeOnly?`
   | `/mysql/release/:version?`
   | `/naceweb/blog/:sort?`
+  | `/nahs/jcyj/:category?`
   | `/namoc/zhanlan`
   | `/nanhua/index-research/:category?`
   | `/nanhua/report/:type1/:type2`
@@ -3865,7 +3866,6 @@ export type RoutePath =
   | `/xjtu/yz/:category?`
   | `/xjtu/zs/:category{.+}?`
   | `/xkb/:channel`
-  | `/xmanhua/:uid`
   | `/xmind/mindmap/:lang?`
   | `/xml/`
   | `/xmnn/epaper/:id?`

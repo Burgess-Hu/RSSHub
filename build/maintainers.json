@@ -6297,6 +6297,9 @@
   "/naceweb/blog/:sort?": [
     "nczitzk"
   ],
+  "/nahs/jcyj/:category?": [
+    "pseudoyu"
+  ],
   "/namoc/zhanlan": [
     "magazian"
   ],
@@ -9383,9 +9386,6 @@
   ],
   "/xjtu/zs/:category{.+}?": [
     "nczitzk"
-  ],
-  "/xmanhua/:uid": [
-    "Ye11"
   ],
   "/xml/": [
     "AboutRSS"
