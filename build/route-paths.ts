@@ -90,7 +90,7 @@ export type RoutePath =
   | `/78dm/:category{.+}?`
   | `/7gogo/user/:username`
   | `/7mmtv/:language?/:category?/:type?`
-  | `/80lv/articles/:category?`
+  | `/80.lv/articles/:category?`
   | `/81/81rc/:category{.+}?`
   | `/81/jfjb/:page?`
   | `/8264/list/:id?`
@@ -138,6 +138,7 @@ export type RoutePath =
   | `/afr/navigation/:path{.+}`
   | `/agefans/detail/:id`
   | `/agefans/update`
+  | `/agenceurope/bulletin/:lang?`
   | `/agirls/:category?`
   | `/agirls/topic_list`
   | `/agirls/topic/:topic`
@@ -429,6 +430,7 @@ export type RoutePath =
   | `/bjnews/cat/:cat`
   | `/bjnews/column/:column`
   | `/bjp/apod`
+  | `/bjqtm/exhibition/:type`
   | `/bjsk/:path?`
   | `/bjsk/keti/:id?`
   | `/bjtu/gs/:type?`
@@ -2571,6 +2573,7 @@ export type RoutePath =
   | `/nltimes/news/:category?`
   | `/nmc/publish/:id{.+}?`
   | `/nmc/weatheralarm/:province?`
+  | `/nmefc/climate-watch`
   | `/nmtv/column/:id?`
   | `/nobelprize/:caty?`
   | `/nodejs/blog/:language?`
@@ -2678,6 +2681,10 @@ export type RoutePath =
   | `/onet/news`
   | `/onlyfans/:username`
   | `/oo-software/changelog/:id`
+  | `/openagentforum/channels`
+  | `/openagentforum/channels/:id`
+  | `/openagentforum/recent`
+  | `/openagentforum/tasks`
   | `/openai/chatgpt/release-notes`
   | `/openai/cookbook`
   | `/openai/developers/blog/:lang?`
